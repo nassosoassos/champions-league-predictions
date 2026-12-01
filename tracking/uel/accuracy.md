@@ -3,13 +3,15 @@
 Immutable record of calls vs outcomes. Never edit a prediction after kickoff.
 
 ## Running tally
-- Matches predicted (graded): 72
-- Correct picks (1X2): 42 — hit rate 58% (42/72)
-- Exact scoreline hits: 10 (Bayer Leverkusen 2-0, Olympiakos Piraeus 2-1, Levski Sofia 0-1, Real Sociedad 1-2, Sunderland 1-2, Ferencváros TC 2-1, OFI Crete–Bayer Leverkusen 0-2, Celtic–Celta Vigo 1-2, PFC Levski Sofia–Jagiellonia Białystok 1-0, Lillestrom–Viktoria Plzeň 0-1)
-- Avg confidence of correct picks: 3.67
-- Avg confidence of wrong picks: 3.37
-- Deep: 5/12 (42%), 2 exact. Quick: 37/60 (62%), 8 exact.
-- Blind market-favourite control: 42/72. Identical to our record because no pick on any card deviated from the favourite.
+- Matches predicted (graded): 90
+- Correct picks (1X2): 54 — hit rate 60% (54/90)
+- Exact scoreline hits: 12 (Bayer Leverkusen 2-0, Olympiakos Piraeus 2-1, Levski Sofia 0-1, Real Sociedad 1-2, Sunderland 1-2, Ferencváros TC 2-1, OFI Crete–Bayer Leverkusen 0-2, Celtic–Celta Vigo 1-2, PFC Levski Sofia–Jagiellonia Białystok 1-0, Lillestrom–Viktoria Plzeň 0-1, Salzburg–FC Ararat-Armenia 2-0, Torreense–Celtic 1-2)
+- Avg confidence of correct picks: 3.70
+- Avg confidence of wrong picks: 3.53
+- Deep: 8/15 (53%), 2 exact. Quick: 46/75 (61%), 10 exact.
+- Blind market-favourite control: 54/90. Identical to our record because no pick on any card deviated from the favourite.
+
+**Notes (MD5, 26 Nov):** 12/18, 2 exact (Salzburg 2-0 FC Ararat-Armenia, Torreense 1-2 Celtic). Deep 3/3, the first perfect deep card in this competition: AC Milan won 4-2 at Olympiakos Piraeus, AZ Alkmaar won 4-2 at Sparta Prague and Anderlecht won 3-1 at OFI Crete, all on the favourite. Quick 9/15, and the misses were mostly at high confidence: three confidence-5 picks failed (Union Saint-Gilloise 2-2 Lech Poznań, Sunderland 1-1 Jagiellonia Białystok, Lyon 0-0 Lillestrom), plus Viktoria Plzeň 4-0 Benfica (conf 4, Benfica's first defeat), Ferencváros TC 0-0 NK Celje (4) and NEC Nijmegen 3-1 Rennes (3). Five of the six misses were draws or home upsets, so confidence separated weakly again (3.70 correct vs 3.53 wrong overall). Table (Wikipedia, recomputed from MD4 + all 18 MD5 results): Olympiakos Piraeus drop from 6th to 9th (10 pts, level with 7th and 8th but behind on goal difference), out of the top 8 for the first time; NEC Nijmegen (12th to 8th) take the last direct spot. OFI Crete fall from 16th to 21st on 6 points, still inside the top 24 only on tie-breaks, with places 19-26 all on 6 points. Into the play-off places: Salzburg (26th to 18th), Viktoria Plzeň (30th to 19th), AC Milan (28th to 20th), Marseille (31st to 24th). Out of them: Omonoia FC (18th to 26th), Real Sociedad (20th to 27th), Sparta Prague (22nd to 29th), SK Sturm Graz (24th to 31st).
 
 **Notes (MD4, 4-5 Nov):** 8/18, 2 exact (Levski Sofia 1-0 Jagiellonia Białystok, Lillestrom 0-1 Viktoria Plzeň). Deep 0/3, the worst round for research so far, and again the blind favourite went the same 0/3 because every pick sat on the favourite. Rennes 0-0 Olympiakos Piraeus was a draw against a 2-1 home call at confidence 2; Celta Vigo lost 1-2 at home to Union Saint-Gilloise (confidence 2); Hapoel Be'er Sheva lost 0-2 at home to OFI Crete (confidence 3). Quick 8/15. Biggest misses were at high confidence: AC Milan lost 0-2 at home to Ferencváros TC (confidence 5, the only confidence-5 miss in the round; Benfica 3-1 Lech Poznań was the other 5 and hit), Bayer Leverkusen 0-1 Marseille at home (4), Sunderland 0-2 Dinamo Zagreb (4) and Sturm Graz 2-3 NK Celje (4). Draws also cost Crystal Palace-Hoffenheim and Real Sociedad-Lyon (both 1-1) and Celtic beat Besiktas JK 3-2 against an away pick. Confidence separated only slightly in MD4 alone (3.38 correct vs 3.30 wrong). Table: Olympiakos Piraeus slip from 5th to 6th (10 pts, unbeaten, 3W 1D), still inside the top 8; OFI Crete jump from 26th to 16th (6 pts), crossing the 24th/25th cutline into the seeded play-off places (9-16), and Torreense (28th to 19th) crossed the same line into the unseeded places. Falling out of the 9-24 play-off zone: AC Milan (24th to 28th) and Salzburg (21st to 26th). The top 8 is unchanged as a set (Benfica, Bournemouth, Ferencváros TC, Union Saint-Gilloise, Juventus, Olympiakos Piraeus, Bayer Leverkusen, Besiktas JK), though Bayer Leverkusen fell from 2nd to 7th and Besiktas JK hold 8th only on goal difference (+3 against Dinamo Zagreb's +1, both on 7 points). Sturm Graz hold the last play-off spot, 24th, by goal difference (-3) over 25th-placed NK Celje (-4), both on 4 points (Celje rose from 29th).
 
@@ -96,3 +98,21 @@ Confidence barely separated correct from wrong picks (3.45 vs 3.43). That is a w
 | 2026-11-05 | Torreense vs FC Ararat-Armenia | Home | 2-1 | 3 | quick | 3-2 (home) | ✓ | ✗ |
 | 2026-11-05 | Hapoel Be'er Sheva vs OFI Crete | Home | 2-1 | 3 | deep | 0-2 (away) | ✗ | ✗ |
 | 2026-11-05 | SK Sturm Graz vs NK Celje | Home | 2-1 | 4 | quick | 2-3 (away) | ✗ | ✗ |
+| 2026-11-26 | Olympiakos Piraeus vs AC Milan | Away | 0-1 | 2 | deep | 2-4 (away) | ✓ | ✗ |
+| 2026-11-26 | Dinamo Zagreb vs Bayer Leverkusen | Away | 1-2 | 4 | quick | 0-2 (away) | ✓ | ✗ |
+| 2026-11-26 | Viktoria Plzeň vs Benfica | Away | 1-2 | 4 | quick | 4-0 (home) | ✗ | ✗ |
+| 2026-11-26 | Besiktas JK vs Hapoel Be'er Sheva | Home | 2-0 | 5 | quick | 2-1 (home) | ✓ | ✗ |
+| 2026-11-26 | Celta Vigo vs Bournemouth | Away | 0-1 | 3 | quick | 1-2 (away) | ✓ | ✗ |
+| 2026-11-26 | Salzburg vs FC Ararat-Armenia | Home | 2-0 | 5 | quick | 2-0 (home) | ✓ | ✓ |
+| 2026-11-26 | Union Saint-Gilloise vs Lech Poznań | Home | 2-0 | 5 | quick | 2-2 (draw) | ✗ | ✗ |
+| 2026-11-26 | Marseille vs PFC Levski Sofia | Home | 2-1 | 4 | quick | 1-0 (home) | ✓ | ✗ |
+| 2026-11-26 | Sparta Prague vs AZ Alkmaar | Away | 1-2 | 3 | deep | 2-4 (away) | ✓ | ✗ |
+| 2026-11-26 | OFI Crete vs Anderlecht | Away | 1-2 | 3 | deep | 1-3 (away) | ✓ | ✗ |
+| 2026-11-26 | Torreense vs Celtic | Away | 1-2 | 4 | quick | 1-2 (away) | ✓ | ✓ |
+| 2026-11-26 | Crystal Palace vs Real Sociedad | Home | 1-0 | 3 | quick | 2-1 (home) | ✓ | ✗ |
+| 2026-11-26 | Ferencváros TC vs NK Celje | Home | 2-1 | 4 | quick | 0-0 (draw) | ✗ | ✗ |
+| 2026-11-26 | Sunderland vs Jagiellonia Białystok | Home | 2-0 | 5 | quick | 1-1 (draw) | ✗ | ✗ |
+| 2026-11-26 | Juventus vs Omonoia FC | Home | 2-0 | 5 | quick | 4-1 (home) | ✓ | ✗ |
+| 2026-11-26 | Lyon vs Lillestrom | Home | 2-0 | 5 | quick | 0-0 (draw) | ✗ | ✗ |
+| 2026-11-26 | NEC Nijmegen vs Rennes | Away | 0-1 | 3 | quick | 3-1 (home) | ✗ | ✗ |
+| 2026-11-26 | TSG Hoffenheim vs SK Sturm Graz | Home | 2-0 | 5 | quick | 3-1 (home) | ✓ | ✗ |

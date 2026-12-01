@@ -1,0 +1,161 @@
+{
+  "generated_at": "2026-12-01T09:00:00Z",
+  "source": "manual — web sources (Wikipedia 2026-27 UCL league-phase page Matchday 5 results + ESPN match pages + a third independent outlet per match); The Odds API scores endpoint only reaches back 3 days, so MD5 night-two (25 Nov) results were no longer available there on 1 Dec",
+  "sources": {
+    "Sabah FK|Barcelona": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_league_phase",
+      "https://www.espn.com/soccer/match/_/gameId/401915378/barcelona-sabah-fk",
+      "https://www.tntsports.co.uk/football/champions-league/2026-2027/sabah-fk-fc-barcelona_mtc21878641/live-commentary.shtml"
+    ],
+    "Slavia Praha|Villarreal": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_league_phase",
+      "https://www.espn.com/soccer/match/_/gameId/401915293/villarreal-slavia-prague",
+      "https://www.vavel.com/en-us/soccer/2026/11/25/1280628-slavia-prague-vs-villarreal-live-score-uefa-champions-league.html"
+    ],
+    "Paris Saint Germain|AS Roma": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_league_phase",
+      "https://www.espn.com/soccer/match/_/gameId/401915374/as-roma-paris-saint-germain",
+      "https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles/all-goals-psg-vs-roma-champions-league-2026-11-25"
+    ],
+    "Atlético Madrid|Viking FK": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_league_phase",
+      "https://www.espn.com/soccer/match/_/gameId/401915291/viking-fk-atletico-madrid",
+      "https://www.flashscore.com/news/soccer-champions-league-atletico-madrid-viking-report-november-25th-2026/C6Or3WwJ/"
+    ],
+    "Lille|Bayern Munich": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_league_phase",
+      "https://www.espn.com/soccer/match/_/gameId/401915377/bayern-munich-lille",
+      "https://fcbayern.com/en/news/matchreports/2026/11/match-report-champions-league-osc-lille-v-fc-bayern-251126"
+    ],
+    "Club Brugge|Liverpool": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_league_phase",
+      "https://www.espn.com/soccer/match/_/gameId/401915292",
+      "https://www.skysports.com/football/club-brugge-vs-liverpool/report/577679"
+    ],
+    "Shakhtar Donetsk|Fenerbahce": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_league_phase",
+      "https://www.espn.co.uk/football/match/_/gameId/401915375",
+      "https://aa.com.tr/en/sports/vedat-muriqi-fires-fenerbahce-to-1-0-win-over-shakhtar-donetsk/4138132"
+    ],
+    "Inter Milan|VfB Stuttgart": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_league_phase",
+      "https://www.espn.com/soccer/match/_/gameId/401915376",
+      "https://www.inter.it/en/news/inter-stuttgart-champions-league-2026-27"
+    ],
+    "Sporting Lisbon|Manchester United": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Champions_League_league_phase",
+      "https://www.espn.com/soccer/match/_/gameId/401915373/manchester-united-sporting-cp",
+      "https://www.tntsports.co.uk/football/champions-league/2026-2027/sporting-cp-manchester-united_mtc21878477/live-commentary.shtml"
+    ]
+  },
+  "matches": [
+    {
+      "match": "Sabah FK vs Barcelona",
+      "home_team": "Sabah FK",
+      "away_team": "Barcelona",
+      "commence_time": "2026-11-25T17:45:00Z",
+      "completed": true,
+      "home_score": "1",
+      "away_score": "4",
+      "final_score": "1-4",
+      "result": "away",
+      "last_update": "2026-12-01T09:00:00Z"
+    },
+    {
+      "match": "Slavia Praha vs Villarreal",
+      "home_team": "Slavia Praha",
+      "away_team": "Villarreal",
+      "commence_time": "2026-11-25T17:45:00Z",
+      "completed": true,
+      "home_score": "0",
+      "away_score": "1",
+      "final_score": "0-1",
+      "result": "away",
+      "last_update": "2026-12-01T09:00:00Z"
+    },
+    {
+      "match": "Paris Saint Germain vs AS Roma",
+      "home_team": "Paris Saint Germain",
+      "away_team": "AS Roma",
+      "commence_time": "2026-11-25T20:00:00Z",
+      "completed": true,
+      "home_score": "2",
+      "away_score": "2",
+      "final_score": "2-2",
+      "result": "draw",
+      "last_update": "2026-12-01T09:00:00Z"
+    },
+    {
+      "match": "Atlético Madrid vs Viking FK",
+      "home_team": "Atlético Madrid",
+      "away_team": "Viking FK",
+      "commence_time": "2026-11-25T20:00:00Z",
+      "completed": true,
+      "home_score": "2",
+      "away_score": "0",
+      "final_score": "2-0",
+      "result": "home",
+      "last_update": "2026-12-01T09:00:00Z"
+    },
+    {
+      "match": "Lille vs Bayern Munich",
+      "home_team": "Lille",
+      "away_team": "Bayern Munich",
+      "commence_time": "2026-11-25T20:00:00Z",
+      "completed": true,
+      "home_score": "2",
+      "away_score": "1",
+      "final_score": "2-1",
+      "result": "home",
+      "last_update": "2026-12-01T09:00:00Z"
+    },
+    {
+      "match": "Club Brugge vs Liverpool",
+      "home_team": "Club Brugge",
+      "away_team": "Liverpool",
+      "commence_time": "2026-11-25T20:00:00Z",
+      "completed": true,
+      "home_score": "0",
+      "away_score": "3",
+      "final_score": "0-3",
+      "result": "away",
+      "last_update": "2026-12-01T09:00:00Z"
+    },
+    {
+      "match": "Shakhtar Donetsk vs Fenerbahce",
+      "home_team": "Shakhtar Donetsk",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-11-25T20:00:00Z",
+      "completed": true,
+      "home_score": "0",
+      "away_score": "1",
+      "final_score": "0-1",
+      "result": "away",
+      "last_update": "2026-12-01T09:00:00Z"
+    },
+    {
+      "match": "Inter Milan vs VfB Stuttgart",
+      "home_team": "Inter Milan",
+      "away_team": "VfB Stuttgart",
+      "commence_time": "2026-11-25T20:00:00Z",
+      "completed": true,
+      "home_score": "2",
+      "away_score": "0",
+      "final_score": "2-0",
+      "result": "home",
+      "last_update": "2026-12-01T09:00:00Z"
+    },
+    {
+      "match": "Sporting Lisbon vs Manchester United",
+      "home_team": "Sporting Lisbon",
+      "away_team": "Manchester United",
+      "commence_time": "2026-11-25T20:00:00Z",
+      "completed": true,
+      "home_score": "2",
+      "away_score": "2",
+      "final_score": "2-2",
+      "result": "draw",
+      "last_update": "2026-12-01T09:00:00Z"
+    }
+  ]
+}

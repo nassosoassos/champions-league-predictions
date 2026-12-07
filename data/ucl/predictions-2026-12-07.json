@@ -1,0 +1,356 @@
+{
+  "matchday": "MD6",
+  "predictions": [
+    {
+      "home_team": "Viking FK",
+      "away_team": "Feyenoord",
+      "commence_time": "2026-12-08T17:45:00Z",
+      "market": {
+        "home": 0.3977,
+        "draw": 0.2404,
+        "away": 0.362
+      },
+      "depth": "deep",
+      "pick": "home",
+      "scoreline": "2-1",
+      "confidence": 2,
+      "rationale": "Market makes Viking a slight 40% home favourite over Feyenoord (36%) on one of the flattest lines of the night. Viking (27th) lean on Zlatko Hovland Tripić (four goals, three assists in the competition, per Squawka); Feyenoord (32nd) come off a heavy defeat at Barcelona. Kickoff's model expects an open game (1.8 vs 2.0 projected goals), so the call is a narrow home win in a high-scoring game, with no confirmed team news to move the price.",
+      "disagreement": "Kickoff's goal projections slightly favour Feyenoord (2.0 vs 1.8), against the market's Viking lean.",
+      "sources": [
+        {
+          "title": "Squawka: Viking vs Feyenoord",
+          "url": "https://www.squawka.com/us/?p=113190"
+        },
+        {
+          "title": "Kickoff: Viking vs Feyenoord stats & odds",
+          "url": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/viking-vs-feyenoord/"
+        },
+        {
+          "title": "Starting11: Viking vs Feyenoord",
+          "url": "https://starting11.com/fixtures/viking-vs-feyenoord"
+        }
+      ]
+    },
+    {
+      "home_team": "Villarreal",
+      "away_team": "Sabah FK",
+      "commence_time": "2026-12-08T17:45:00Z",
+      "market": {
+        "home": 0.8165,
+        "draw": 0.1131,
+        "away": 0.0704
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "2-0",
+      "confidence": 5,
+      "rationale": "Market-derived pick, no dedicated research this round; Villarreal priced at 82% to beat Sabah FK at home.",
+      "sources": []
+    },
+    {
+      "home_team": "AEK Athens",
+      "away_team": "Galatasaray",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "market": {
+        "home": 0.3673,
+        "draw": 0.2596,
+        "away": 0.3731
+      },
+      "depth": "deep",
+      "pick": "away",
+      "scoreline": "1-2",
+      "confidence": 2,
+      "rationale": "The market has this a near coin-flip, Galatasaray 37% to AEK 37% with the draw at 26%. Previews point the same way on form: Galatasaray (14th, 9 pts) come in off back-to-back wins at Lille and at home to Stuttgart and have scored in six straight UCL games, while AEK (31st, 3 pts, -7 GD) are on a losing run. No confirmed team news either side, so no move off the market: Galatasaray narrowly, at low confidence.",
+      "disagreement": "Wincomparator's model leans AEK (55%), against the market's dead-even line.",
+      "sources": [
+        {
+          "title": "Squawka: AEK Athens vs Galatasaray",
+          "url": "https://www.squawka.com/ca/?p=28722"
+        },
+        {
+          "title": "Kickoff: AEK vs Galatasaray stats & odds",
+          "url": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/aek-vs-galatasaray/"
+        },
+        {
+          "title": "Oddspedia: AEK Athens - Galatasaray",
+          "url": "https://oddspedia.com/football/aek-athens-galatasaray-98187"
+        },
+        {
+          "title": "Wincomparator prediction",
+          "url": "https://www.wincomparator.com/predictions/aek-athens-galatasaray-8786682/"
+        }
+      ]
+    },
+    {
+      "home_team": "AS Roma",
+      "away_team": "Sporting Lisbon",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "market": {
+        "home": 0.6453,
+        "draw": 0.1984,
+        "away": 0.1563
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "2-1",
+      "confidence": 4,
+      "rationale": "Market-derived pick, no dedicated research this round; AS Roma priced at 65% to beat Sporting Lisbon at home.",
+      "sources": []
+    },
+    {
+      "home_team": "Aston Villa",
+      "away_team": "Paris Saint Germain",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "market": {
+        "home": 0.255,
+        "draw": 0.2329,
+        "away": 0.5121
+      },
+      "depth": "quick",
+      "pick": "away",
+      "scoreline": "1-2",
+      "confidence": 3,
+      "rationale": "Market-derived pick, no dedicated research this round; Paris Saint Germain priced at 51% to beat Aston Villa away.",
+      "sources": []
+    },
+    {
+      "home_team": "Barcelona",
+      "away_team": "Manchester City",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "market": {
+        "home": 0.485,
+        "draw": 0.2174,
+        "away": 0.2977
+      },
+      "depth": "deep",
+      "pick": "home",
+      "scoreline": "2-1",
+      "confidence": 3,
+      "rationale": "Market favours Barcelona at 49% against City's 30%. Barça are 4th on 12, City 8th on 10 and on the top-8 line. City's recent European form (W L W W) includes a 2-4 home defeat to PSG. Predicted lineups (Joan Garcia; Donnarumma, Haaland) are unconfirmed and point to no fresh absences, so the call stays with the market: Barcelona 2-1.",
+      "disagreement": "Squawka's model rates Barcelona at 75%, well above the market.",
+      "sources": [
+        {
+          "title": "Squawka: Barcelona vs Manchester City",
+          "url": "https://www.squawka.com/us/?p=113201"
+        }
+      ]
+    },
+    {
+      "home_team": "Bayern Munich",
+      "away_team": "Slavia Praha",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "market": {
+        "home": 0.8363,
+        "draw": 0.1037,
+        "away": 0.0599
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "3-0",
+      "confidence": 5,
+      "rationale": "Market-derived pick, no dedicated research this round; Bayern Munich priced at 84% to beat Slavia Praha at home.",
+      "sources": []
+    },
+    {
+      "home_team": "Manchester United",
+      "away_team": "RB Leipzig",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "market": {
+        "home": 0.4867,
+        "draw": 0.2256,
+        "away": 0.2877
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "2-1",
+      "confidence": 3,
+      "rationale": "Market-derived pick, no dedicated research this round; Manchester United priced at 49% to beat RB Leipzig at home.",
+      "sources": []
+    },
+    {
+      "home_team": "Napoli",
+      "away_team": "Club Brugge",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "market": {
+        "home": 0.546,
+        "draw": 0.2228,
+        "away": 0.2312
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "2-1",
+      "confidence": 3,
+      "rationale": "Market-derived pick, no dedicated research this round; Napoli priced at 55% to beat Club Brugge at home.",
+      "sources": []
+    },
+    {
+      "home_team": "Real Betis",
+      "away_team": "Como",
+      "commence_time": "2026-12-09T17:45:00Z",
+      "market": {
+        "home": 0.355,
+        "draw": 0.2504,
+        "away": 0.3947
+      },
+      "depth": "deep",
+      "pick": "away",
+      "scoreline": "1-2",
+      "confidence": 2,
+      "rationale": "Market slightly favours Como (39%) at Betis (36%), a top-8 meeting between 3rd and 6th. Squawka reports no fresh fitness concerns for either side, and Kickoff gives Betis 1.6 projected goals, so both should score. With nothing unpriced to act on, the call stays with the market: Como by one, low confidence.",
+      "sources": [
+        {
+          "title": "Squawka: Real Betis vs Como",
+          "url": "https://www.squawka.com/us/?p=114247"
+        },
+        {
+          "title": "Kickoff: Real Betis vs Como stats & odds",
+          "url": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/real-betis-vs-como-calcio/"
+        }
+      ]
+    },
+    {
+      "home_team": "ŠK Slovan Bratislava",
+      "away_team": "Shakhtar Donetsk",
+      "commence_time": "2026-12-09T17:45:00Z",
+      "market": {
+        "home": 0.1914,
+        "draw": 0.2284,
+        "away": 0.5802
+      },
+      "depth": "quick",
+      "pick": "away",
+      "scoreline": "1-2",
+      "confidence": 4,
+      "rationale": "Market-derived pick, no dedicated research this round; Shakhtar Donetsk priced at 58% to beat ŠK Slovan Bratislava away.",
+      "sources": []
+    },
+    {
+      "home_team": "Arsenal",
+      "away_team": "Real Madrid",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "market": {
+        "home": 0.4295,
+        "draw": 0.2425,
+        "away": 0.328
+      },
+      "depth": "deep",
+      "pick": "home",
+      "scoreline": "2-1",
+      "confidence": 3,
+      "rationale": "Market makes Arsenal 43% at home to Real Madrid (33%). Madrid lead the table with 15 points from 15 (four straight wins including 4-3 at Roma), while Arsenal are 7th and unbeaten on 11. There is no confirmed team news, so no adjustment: Arsenal 2-1, the same score Squawka predicts.",
+      "disagreement": "Squawka's model is far more bullish on Arsenal than the market (61/20/19 vs 43/24/33).",
+      "sources": [
+        {
+          "title": "Squawka: Arsenal vs Real Madrid prediction",
+          "url": "https://www.squawka.com/us/?p=114270"
+        }
+      ]
+    },
+    {
+      "home_team": "Borussia Dortmund",
+      "away_team": "Inter Milan",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "market": {
+        "home": 0.3799,
+        "draw": 0.2498,
+        "away": 0.3702
+      },
+      "depth": "deep",
+      "pick": "home",
+      "scoreline": "1-0",
+      "confidence": 2,
+      "rationale": "The tightest line on the card: Dortmund 38%, Inter 37%, draw 25%. The two sit 10th (10 pts, level with 8th-placed City) and 12th (9 pts), so a win could carry either side into the top eight. No current team news or 2026-27 preview could be found (searches returned last season's January meeting), so this is market-led: a narrow home win at minimum confidence.",
+      "disagreement": "Foresportia's model prices the draw higher than the market (31% vs 25%).",
+      "sources": [
+        {
+          "title": "Foresportia: Dortmund vs Inter prediction",
+          "url": "https://www.foresportia.com/en/prediction/champions-league/borussia-dortmund-fc-internazionale-milano-2026-12-09/"
+        },
+        {
+          "title": "Gambling.com match dossier",
+          "url": "https://www.gambling.com/betbuilderai/leagues/match/borussia-dortmund-vs-inter-1635650"
+        }
+      ]
+    },
+    {
+      "home_team": "LASK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "market": {
+        "home": 0.3386,
+        "draw": 0.2547,
+        "away": 0.4067
+      },
+      "depth": "quick",
+      "pick": "away",
+      "scoreline": "0-1",
+      "confidence": 3,
+      "rationale": "Market-derived pick, no dedicated research this round; Fenerbahce priced at 41% to beat LASK away.",
+      "sources": []
+    },
+    {
+      "home_team": "Liverpool",
+      "away_team": "Porto",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "market": {
+        "home": 0.6407,
+        "draw": 0.1993,
+        "away": 0.16
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "2-0",
+      "confidence": 4,
+      "rationale": "Market-derived pick, no dedicated research this round; Liverpool priced at 64% to beat Porto at home.",
+      "sources": []
+    },
+    {
+      "home_team": "PSV Eindhoven",
+      "away_team": "Atlético Madrid",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "market": {
+        "home": 0.2829,
+        "draw": 0.2346,
+        "away": 0.4825
+      },
+      "depth": "quick",
+      "pick": "away",
+      "scoreline": "1-2",
+      "confidence": 3,
+      "rationale": "Market-derived pick, no dedicated research this round; Atlético Madrid priced at 48% to beat PSV Eindhoven away.",
+      "sources": []
+    },
+    {
+      "home_team": "RC Lens",
+      "away_team": "Bodø/Glimt",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "market": {
+        "home": 0.4149,
+        "draw": 0.2408,
+        "away": 0.3443
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "1-0",
+      "confidence": 3,
+      "rationale": "Market-derived pick, no dedicated research this round; RC Lens priced at 41% to beat Bodø/Glimt at home.",
+      "sources": []
+    },
+    {
+      "home_team": "VfB Stuttgart",
+      "away_team": "Lille",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "market": {
+        "home": 0.5257,
+        "draw": 0.231,
+        "away": 0.2433
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "2-1",
+      "confidence": 3,
+      "rationale": "Market-derived pick, no dedicated research this round; VfB Stuttgart priced at 53% to beat Lille at home.",
+      "sources": []
+    }
+  ]
+}

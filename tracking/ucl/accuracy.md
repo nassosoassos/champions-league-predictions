@@ -3,13 +3,14 @@
 Immutable record of calls vs outcomes. Never edit a prediction after kickoff.
 
 ## Running tally
-- Matches predicted (graded): 90
-- Correct picks (1X2): 61 — hit rate 68% (61/90)
-- Exact scoreline hits: 6 (Real Madrid 2-1, Liverpool 2-1, Shakhtar Donetsk 0-1 Sporting Lisbon, Borussia Dortmund 2-1 Real Betis, ŠK Slovan Bratislava 0-2 Real Betis, Shakhtar Donetsk 0-1 Fenerbahce)
-- Avg confidence of correct picks: 3.92
-- Avg confidence of wrong picks: 3.28
-- Deep: 16/29 (55%), 2 exact. Quick: 45/61 (74%), 4 exact.
-- Blind market-favourite control: 61/90 — identical, because no pick on any card so far deviated from the favourite.
+- Matches predicted (graded): 108
+- Correct picks (1X2): 68 — hit rate 63% (68/108)
+- Exact scoreline hits: 8 (Real Madrid 2-1, Liverpool 2-1, Shakhtar Donetsk 0-1 Sporting Lisbon, Borussia Dortmund 2-1 Real Betis, ŠK Slovan Bratislava 0-2 Real Betis, Shakhtar Donetsk 0-1 Fenerbahce, Barcelona 2-1 Manchester City, Napoli 2-1 Club Brugge)
+- Avg confidence of correct picks: 3.84
+- Avg confidence of wrong picks: 3.25
+- Deep: 19/35 (54%), 3 exact. Quick: 49/73 (67%), 5 exact.
+- Blind market-favourite control: 68/108 — identical, because no pick on any card so far deviated from the favourite.
+- MD6 (8-9 Dec): 7/18, the worst matchday so far. Night one 4/9, night two 3/9. Deep 3/6: Viking FK 3-2 Feyenoord, Barcelona 2-1 Manchester City (exact) and Borussia Dortmund 2-1 Inter Milan hit; AEK Athens 3-3 Galatasaray and Real Betis 0-0 Como were draws, and Real Madrid won 4-2 at Arsenal. Quick 4/12, with five draws among the misses (AS Roma 0-0 Sporting Lisbon, Aston Villa 1-1 Paris Saint Germain, Manchester United 1-1 RB Leipzig, LASK 2-2 Fenerbahce, PSV Eindhoven 1-1 Atlético Madrid). The two big upsets: Slavia Praha won 5-3 at Bayern Munich (an 84% home favourite, conf 5) and Porto won 1-2 at Liverpool (conf 4). Napoli 2-1 Club Brugge was a second exact score. Cutlines after MD6 (table recomputed from the MD5 table plus all 18 MD6 results; not yet cross-checked against an official source): Borussia Dortmund (10th to 6th) and Sporting Lisbon (9th to 8th) entered the top 8, while Arsenal (7th to 9th) and Manchester City (8th to 11th) dropped out. Shakhtar Donetsk (26th to 21st) and Viking FK (27th to 24th) climbed into the play-off places, and RB Leipzig (23rd to 26th) and Bodø/Glimt (20th to 28th) fell out of them. Real Madrid lead on 18, Barcelona 15.
 - MD5 night two (25 Nov): 6/9, MD5 total 12/18. Deep 2/3: Villarreal won 1-0 at Slavia Praha and Fenerbahce won 1-0 at Shakhtar Donetsk (exact score, at confidence 2); Sporting Lisbon 2-2 Manchester United was a draw against a home call. Quick 4/6; the misses were Paris Saint Germain 2-2 AS Roma (conf 4) and Lille 2-1 Bayern Munich (conf 4). Cutlines after MD5 (table from Wikipedia, recomputed from MD4 + all 18 MD5 results): Real Betis (11th to 6th) entered the top 8 and Aston Villa (6th to 11th) dropped out; Bodø/Glimt (25th to 20th), Porto (26th to 22nd), RB Leipzig (29th to 23rd) and Villarreal (28th to 24th) climbed into the play-off places, while AS Roma (20th to 25th), Shakhtar Donetsk (21st to 26th), Viking FK (22nd to 27th) and PSV Eindhoven (24th to 30th) fell out of them. Real Madrid lead on 15, PSG 13.
 - MD5 night one (24 Nov): 6/9. Deep 1/2: Porto won 1-0 at Feyenoord, while Galatasaray beat Aston Villa 1-0 at home against a 43% Villa favourite. Quick 5/7. Both misses were draws: Manchester City 2-2 Napoli (conf 5) and Arsenal 1-1 Borussia Dortmund (conf 4). One exact score, ŠK Slovan Bratislava 0-2 Real Betis.
 - MD4 (3-4 Nov): 15/18. Deep 6/6 — the first perfect deep card: Galatasaray 2-0 VfB Stuttgart, Manchester United 3-2 AS Roma, Atlético Madrid 0-2 Bayern Munich, Feyenoord 0-3 Inter Milan, RC Lens 1-9 Como (a record-equalling margin, picked at confidence 3) and Porto 4-1 Napoli; every one of them was a market favourite, so the blind control scored the same. Quick 9/12; the misses were Bodø/Glimt 0-0 Lille (conf 4), Fenerbahce 3-2 Liverpool (conf 4, Liverpool's first league-phase defeat) and PSV Eindhoven 1-2 Club Brugge (conf 3). Two exact scores, Shakhtar Donetsk 0-1 Sporting Lisbon and Borussia Dortmund 2-1 Real Betis, the first exact hits since MD1. Cutlines moved between the MD3 and MD4 tables: Como (9th to 4th) and Manchester City (10th to 7th) climbed into the top eight, pushing out Real Betis (5th to 11th) and VfB Stuttgart (6th to 14th); Fenerbahce (31st to 19th) and Viking FK (33rd to 22nd) climbed into the knockout play-off places, while Napoli (22nd to 27th) and Villarreal (19th to 28th) fell out of them.
@@ -117,3 +118,21 @@ Correct picks carried higher average confidence than wrong ones (4.08 vs 3.20), 
 | 2026-11-25 | Shakhtar Donetsk vs Fenerbahce | Away | 0-1 | 2 | deep | 0-1 (away) | ✓ | ✓ |
 | 2026-11-25 | Inter Milan vs VfB Stuttgart | Home | 2-1 | 4 | quick | 2-0 (home) | ✓ | ✗ |
 | 2026-11-25 | Sporting Lisbon vs Manchester United | Home | 2-1 | 2 | deep | 2-2 (draw) | ✗ | ✗ |
+| 2026-12-08 | Viking FK vs Feyenoord | Home | 2-1 | 2 | deep | 3-2 (home) | ✓ | ✗ |
+| 2026-12-08 | Villarreal vs Sabah FK | Home | 2-0 | 5 | quick | 4-2 (home) | ✓ | ✗ |
+| 2026-12-08 | AEK Athens vs Galatasaray | Away | 1-2 | 2 | deep | 3-3 (draw) | ✗ | ✗ |
+| 2026-12-08 | AS Roma vs Sporting Lisbon | Home | 2-1 | 4 | quick | 0-0 (draw) | ✗ | ✗ |
+| 2026-12-08 | Aston Villa vs Paris Saint Germain | Away | 1-2 | 3 | quick | 1-1 (draw) | ✗ | ✗ |
+| 2026-12-08 | Barcelona vs Manchester City | Home | 2-1 | 3 | deep | 2-1 (home) | ✓ | ✓ |
+| 2026-12-08 | Bayern Munich vs Slavia Praha | Home | 3-0 | 5 | quick | 3-5 (away) | ✗ | ✗ |
+| 2026-12-08 | Manchester United vs RB Leipzig | Home | 2-1 | 3 | quick | 1-1 (draw) | ✗ | ✗ |
+| 2026-12-08 | Napoli vs Club Brugge | Home | 2-1 | 3 | quick | 2-1 (home) | ✓ | ✓ |
+| 2026-12-09 | Real Betis vs Como | Away | 1-2 | 2 | deep | 0-0 (draw) | ✗ | ✗ |
+| 2026-12-09 | ŠK Slovan Bratislava vs Shakhtar Donetsk | Away | 1-2 | 4 | quick | 0-3 (away) | ✓ | ✗ |
+| 2026-12-09 | Arsenal vs Real Madrid | Home | 2-1 | 3 | deep | 2-4 (away) | ✗ | ✗ |
+| 2026-12-09 | Borussia Dortmund vs Inter Milan | Home | 1-0 | 2 | deep | 2-1 (home) | ✓ | ✗ |
+| 2026-12-09 | LASK vs Fenerbahce | Away | 0-1 | 3 | quick | 2-2 (draw) | ✗ | ✗ |
+| 2026-12-09 | Liverpool vs Porto | Home | 2-0 | 4 | quick | 1-2 (away) | ✗ | ✗ |
+| 2026-12-09 | PSV Eindhoven vs Atlético Madrid | Away | 1-2 | 3 | quick | 1-1 (draw) | ✗ | ✗ |
+| 2026-12-09 | RC Lens vs Bodø/Glimt | Home | 1-0 | 3 | quick | 4-0 (home) | ✓ | ✗ |
+| 2026-12-09 | VfB Stuttgart vs Lille | Home | 2-1 | 3 | quick | 0-1 (away) | ✗ | ✗ |

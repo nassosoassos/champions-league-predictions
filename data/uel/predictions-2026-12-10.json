@@ -1,0 +1,347 @@
+{
+  "matchday": "MD6",
+  "predictions": [
+    {
+      "home_team": "AZ Alkmaar",
+      "away_team": "SK Sturm Graz",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "market": {
+        "home": 0.6662,
+        "draw": 0.1872,
+        "away": 0.1467
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "2-1",
+      "confidence": 4,
+      "rationale": "Market-derived pick, no dedicated research this round; AZ Alkmaar priced at 67% to beat SK Sturm Graz at home.",
+      "sources": []
+    },
+    {
+      "home_team": "Anderlecht",
+      "away_team": "TSG Hoffenheim",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "market": {
+        "home": 0.3739,
+        "draw": 0.256,
+        "away": 0.3701
+      },
+      "depth": "deep",
+      "pick": "home",
+      "scoreline": "2-1",
+      "confidence": 2,
+      "rationale": "The market can barely separate them (37/26/37), the tightest line on the card. Hoffenheim travel short-handed: previews list Nathan De Cat out and Bernardo injured or doubtful, and one report has Kramaric missing after a training setback (unconfirmed elsewhere). Anderlecht are without Camara and Hey but come in on a run of European wins, so the pick stays with the marginal home favourite at the lowest confidence.",
+      "disagreement": "Tipsters split: Sports Mole has Anderlecht 2-1, Sportskeeda a 1-1 draw, and Statz's model leans Hoffenheim 38/25/37.",
+      "sources": [
+        {
+          "title": "Goal — Anderlecht vs Hoffenheim preview",
+          "url": "https://www.goal.com/en/news/anderlecht-hoffenheim-uefa-europa-league-preview/blt535b00a544746ca7"
+        },
+        {
+          "title": "Sports Mole — Anderlecht vs Hoffenheim prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/anderlecht/europa-league/preview/anderlecht-vs-hoffenheim-prediction-team-news-lineups_610810.html"
+        },
+        {
+          "title": "Sportskeeda — Anderlecht vs Hoffenheim prediction",
+          "url": "https://www.sportskeeda.com/football/anderlecht-vs-hoffenheim-prediction-betting-tips-december-10th-2026"
+        },
+        {
+          "title": "Statz — Anderlecht vs Hoffenheim predictions",
+          "url": "https://statz.ai/news/19873818-anderlecht-vs-hoffenheim-predictions-betting-tips"
+        }
+      ]
+    },
+    {
+      "home_team": "Marseille",
+      "away_team": "Celta Vigo",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "market": {
+        "home": 0.4153,
+        "draw": 0.2737,
+        "away": 0.311
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "1-0",
+      "confidence": 3,
+      "rationale": "Market-derived pick, no dedicated research this round; Marseille priced at 42% to beat Celta Vigo at home.",
+      "sources": []
+    },
+    {
+      "home_team": "Omonoia FC",
+      "away_team": "Celtic",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "market": {
+        "home": 0.3107,
+        "draw": 0.2548,
+        "away": 0.4345
+      },
+      "depth": "quick",
+      "pick": "away",
+      "scoreline": "0-1",
+      "confidence": 3,
+      "rationale": "Market-derived pick, no dedicated research this round; Celtic priced at 43% to beat Omonoia FC away.",
+      "sources": []
+    },
+    {
+      "home_team": "Jagiellonia Białystok",
+      "away_team": "Crystal Palace",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "market": {
+        "home": 0.2021,
+        "draw": 0.2345,
+        "away": 0.5634
+      },
+      "depth": "quick",
+      "pick": "away",
+      "scoreline": "1-2",
+      "confidence": 4,
+      "rationale": "Market-derived pick, no dedicated research this round; Crystal Palace priced at 56% to beat Jagiellonia Białystok away.",
+      "sources": []
+    },
+    {
+      "home_team": "Rennes",
+      "away_team": "Dinamo Zagreb",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "market": {
+        "home": 0.5386,
+        "draw": 0.2308,
+        "away": 0.2306
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "2-1",
+      "confidence": 3,
+      "rationale": "Market-derived pick, no dedicated research this round; Rennes priced at 54% to beat Dinamo Zagreb at home.",
+      "sources": []
+    },
+    {
+      "home_team": "FC Ararat-Armenia",
+      "away_team": "NEC Nijmegen",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "market": {
+        "home": 0.1588,
+        "draw": 0.1891,
+        "away": 0.6521
+      },
+      "depth": "quick",
+      "pick": "away",
+      "scoreline": "1-2",
+      "confidence": 4,
+      "rationale": "Market-derived pick, no dedicated research this round; NEC Nijmegen priced at 65% to beat FC Ararat-Armenia away.",
+      "sources": []
+    },
+    {
+      "home_team": "Hapoel Be'er Sheva",
+      "away_team": "Juventus",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "market": {
+        "home": 0.0914,
+        "draw": 0.1467,
+        "away": 0.7619
+      },
+      "depth": "quick",
+      "pick": "away",
+      "scoreline": "0-2",
+      "confidence": 5,
+      "rationale": "Market-derived pick, no dedicated research this round; Juventus priced at 76% to beat Hapoel Be'er Sheva away.",
+      "sources": []
+    },
+    {
+      "home_team": "NK Celje",
+      "away_team": "Olympiakos Piraeus",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "market": {
+        "home": 0.1527,
+        "draw": 0.2133,
+        "away": 0.634
+      },
+      "depth": "deep",
+      "pick": "away",
+      "scoreline": "1-2",
+      "confidence": 4,
+      "rationale": "The market makes Olympiakos clear favourites (15/21/63). El Kaabi is still out with a broken cheekbone, so Armando González is expected to lead the line, while Celje lose centre-back Tutyskinas to suspension. Olympiakos are unbeaten away in this league phase; the absences were known before today's prices, so the call follows the market.",
+      "disagreement": "Previews mostly back Olympiakos (Squawka 0-1, The Playoffs 1-2, Sportskeeda and tips.gg 1-3); Statz and Affprosoft go for a 1-1 draw.",
+      "sources": [
+        {
+          "title": "Squawka — Celje vs Olympiacos predictions",
+          "url": "https://www.squawka.com/en/news/previews/celje-vs-olympiacos-predictions-today-10-12-2026/"
+        },
+        {
+          "title": "Sportskeeda — NK Celje vs Olympiacos prediction",
+          "url": "https://www.sportskeeda.com/football/nk-celje-vs-olympiacos-prediction-betting-tips-december-10th-2026"
+        },
+        {
+          "title": "tips.gg — Celje vs Olympiacos prediction",
+          "url": "https://tips.gg/article/celje-vs-olympiacos-10-12-2026/"
+        },
+        {
+          "title": "Statz — Celje vs Olympiacos predictions",
+          "url": "https://statz.ai/news/19873908-celje-vs-olympiacos-fc-predictions-betting-tips"
+        }
+      ]
+    },
+    {
+      "home_team": "AC Milan",
+      "away_team": "Sunderland",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "market": {
+        "home": 0.5126,
+        "draw": 0.2644,
+        "away": 0.223
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "2-1",
+      "confidence": 3,
+      "rationale": "Market-derived pick, no dedicated research this round; AC Milan priced at 51% to beat Sunderland at home.",
+      "sources": []
+    },
+    {
+      "home_team": "Bayer Leverkusen",
+      "away_team": "Besiktas JK",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "market": {
+        "home": 0.6782,
+        "draw": 0.1765,
+        "away": 0.1453
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "2-1",
+      "confidence": 4,
+      "rationale": "Market-derived pick, no dedicated research this round; Bayer Leverkusen priced at 68% to beat Besiktas JK at home.",
+      "sources": []
+    },
+    {
+      "home_team": "Benfica",
+      "away_team": "OFI Crete",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "market": {
+        "home": 0.8664,
+        "draw": 0.0875,
+        "away": 0.0461
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "3-0",
+      "confidence": 5,
+      "rationale": "Market-derived pick, no dedicated research this round; Benfica priced at 87% to beat OFI Crete at home.",
+      "sources": []
+    },
+    {
+      "home_team": "Bournemouth",
+      "away_team": "Viktoria Plzeň",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "market": {
+        "home": 0.7342,
+        "draw": 0.1633,
+        "away": 0.1025
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "2-0",
+      "confidence": 5,
+      "rationale": "Market-derived pick, no dedicated research this round; Bournemouth priced at 73% to beat Viktoria Plzeň at home.",
+      "sources": []
+    },
+    {
+      "home_team": "Lech Poznań",
+      "away_team": "Ferencváros TC",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "market": {
+        "home": 0.3428,
+        "draw": 0.2705,
+        "away": 0.3867
+      },
+      "depth": "deep",
+      "pick": "away",
+      "scoreline": "1-2",
+      "confidence": 3,
+      "rationale": "The market makes Ferencváros narrow favourites (34/27/39), surprisingly close given the table: previews put them third on 13 points and unbeaten, against Lech 34th on 2, winless in five and with 14 goals conceded in five European games. The pick stays with the market; confidence is raised one notch above the probability band because form and tipster consensus both point the same way.",
+      "disagreement": "Most previews back an away win (typically 1-2); Statz is the outlier with a 1-1 draw.",
+      "sources": [
+        {
+          "title": "Sportskeeda — Lech Poznan vs Ferencvaros prediction",
+          "url": "https://www.sportskeeda.com/football/lech-poznan-vs-ferencvaros-prediction-betting-tips-december-10th-2026"
+        },
+        {
+          "title": "tips.gg — Lech Poznan vs Ferencvaros prediction",
+          "url": "https://tips.gg/article/lech-poznan-vs-ferencvaros-10-12-2026/"
+        },
+        {
+          "title": "WhoScored — Lech Poznan vs Ferencvaros lineups and prediction",
+          "url": "https://www.whoscored.com/articles/HZlKEEZfUUCwqRVLWfjyxw/show/cng111-20261210-lech-poznan-vs-ferencvaros-prediction-1796904739"
+        },
+        {
+          "title": "Statz — Lech Poznań vs Ferencvárosi predictions",
+          "url": "https://statz.ai/news/19873906-lech-poznan-vs-ferencvarosi-predictions-betting-tips"
+        }
+      ]
+    },
+    {
+      "home_team": "PFC Levski Sofia",
+      "away_team": "Lillestrom",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "market": {
+        "home": 0.541,
+        "draw": 0.2556,
+        "away": 0.2035
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "2-1",
+      "confidence": 3,
+      "rationale": "Market-derived pick, no dedicated research this round; PFC Levski Sofia priced at 54% to beat Lillestrom at home.",
+      "sources": []
+    },
+    {
+      "home_team": "Lyon",
+      "away_team": "Union Saint-Gilloise",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "market": {
+        "home": 0.4089,
+        "draw": 0.2737,
+        "away": 0.3174
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "1-0",
+      "confidence": 3,
+      "rationale": "Market-derived pick, no dedicated research this round; Lyon priced at 41% to beat Union Saint-Gilloise at home.",
+      "sources": []
+    },
+    {
+      "home_team": "Real Sociedad",
+      "away_team": "Torreense",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "market": {
+        "home": 0.8263,
+        "draw": 0.111,
+        "away": 0.0627
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "2-0",
+      "confidence": 5,
+      "rationale": "Market-derived pick, no dedicated research this round; Real Sociedad priced at 83% to beat Torreense at home.",
+      "sources": []
+    },
+    {
+      "home_team": "Salzburg",
+      "away_team": "Sparta Prague",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "market": {
+        "home": 0.4802,
+        "draw": 0.2411,
+        "away": 0.2787
+      },
+      "depth": "quick",
+      "pick": "home",
+      "scoreline": "2-1",
+      "confidence": 3,
+      "rationale": "Market-derived pick, no dedicated research this round; Salzburg priced at 48% to beat Sparta Prague at home.",
+      "sources": []
+    }
+  ]
+}

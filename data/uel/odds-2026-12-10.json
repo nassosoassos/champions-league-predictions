@@ -1,0 +1,239 @@
+{
+  "generated_at": "2026-12-10T15:01:15.037310+00:00",
+  "matches": [
+    {
+      "match": "AZ Alkmaar vs SK Sturm Graz",
+      "home_team": "AZ Alkmaar",
+      "away_team": "SK Sturm Graz",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.6662,
+        "draw": 0.1872,
+        "away": 0.1467
+      },
+      "market_favorite": "home"
+    },
+    {
+      "match": "Anderlecht vs TSG Hoffenheim",
+      "home_team": "Anderlecht",
+      "away_team": "TSG Hoffenheim",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.3739,
+        "draw": 0.256,
+        "away": 0.3701
+      },
+      "market_favorite": "home"
+    },
+    {
+      "match": "Marseille vs Celta Vigo",
+      "home_team": "Marseille",
+      "away_team": "Celta Vigo",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.4153,
+        "draw": 0.2737,
+        "away": 0.311
+      },
+      "market_favorite": "home"
+    },
+    {
+      "match": "Omonoia FC vs Celtic",
+      "home_team": "Omonoia FC",
+      "away_team": "Celtic",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.3107,
+        "draw": 0.2548,
+        "away": 0.4345
+      },
+      "market_favorite": "away"
+    },
+    {
+      "match": "Jagiellonia Bia\u0142ystok vs Crystal Palace",
+      "home_team": "Jagiellonia Bia\u0142ystok",
+      "away_team": "Crystal Palace",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.2021,
+        "draw": 0.2345,
+        "away": 0.5634
+      },
+      "market_favorite": "away"
+    },
+    {
+      "match": "Rennes vs Dinamo Zagreb",
+      "home_team": "Rennes",
+      "away_team": "Dinamo Zagreb",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.5386,
+        "draw": 0.2308,
+        "away": 0.2306
+      },
+      "market_favorite": "home"
+    },
+    {
+      "match": "FC Ararat-Armenia vs NEC Nijmegen",
+      "home_team": "FC Ararat-Armenia",
+      "away_team": "NEC Nijmegen",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.1588,
+        "draw": 0.1891,
+        "away": 0.6521
+      },
+      "market_favorite": "away"
+    },
+    {
+      "match": "Hapoel Be'er Sheva vs Juventus",
+      "home_team": "Hapoel Be'er Sheva",
+      "away_team": "Juventus",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.0914,
+        "draw": 0.1467,
+        "away": 0.7619
+      },
+      "market_favorite": "away"
+    },
+    {
+      "match": "NK Celje vs Olympiakos Piraeus",
+      "home_team": "NK Celje",
+      "away_team": "Olympiakos Piraeus",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.1527,
+        "draw": 0.2133,
+        "away": 0.634
+      },
+      "market_favorite": "away"
+    },
+    {
+      "match": "AC Milan vs Sunderland",
+      "home_team": "AC Milan",
+      "away_team": "Sunderland",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.5126,
+        "draw": 0.2644,
+        "away": 0.223
+      },
+      "market_favorite": "home"
+    },
+    {
+      "match": "Bayer Leverkusen vs Besiktas JK",
+      "home_team": "Bayer Leverkusen",
+      "away_team": "Besiktas JK",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.6782,
+        "draw": 0.1765,
+        "away": 0.1453
+      },
+      "market_favorite": "home"
+    },
+    {
+      "match": "Benfica vs OFI Crete",
+      "home_team": "Benfica",
+      "away_team": "OFI Crete",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.8664,
+        "draw": 0.0875,
+        "away": 0.0461
+      },
+      "market_favorite": "home"
+    },
+    {
+      "match": "Bournemouth vs Viktoria Plze\u0148",
+      "home_team": "Bournemouth",
+      "away_team": "Viktoria Plze\u0148",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.7342,
+        "draw": 0.1633,
+        "away": 0.1025
+      },
+      "market_favorite": "home"
+    },
+    {
+      "match": "Lech Pozna\u0144 vs Ferencv\u00e1ros TC",
+      "home_team": "Lech Pozna\u0144",
+      "away_team": "Ferencv\u00e1ros TC",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.3428,
+        "draw": 0.2705,
+        "away": 0.3867
+      },
+      "market_favorite": "away"
+    },
+    {
+      "match": "PFC Levski Sofia vs Lillestrom",
+      "home_team": "PFC Levski Sofia",
+      "away_team": "Lillestrom",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.541,
+        "draw": 0.2556,
+        "away": 0.2035
+      },
+      "market_favorite": "home"
+    },
+    {
+      "match": "Lyon vs Union Saint-Gilloise",
+      "home_team": "Lyon",
+      "away_team": "Union Saint-Gilloise",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.4089,
+        "draw": 0.2737,
+        "away": 0.3174
+      },
+      "market_favorite": "home"
+    },
+    {
+      "match": "Real Sociedad vs Torreense",
+      "home_team": "Real Sociedad",
+      "away_team": "Torreense",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.8263,
+        "draw": 0.111,
+        "away": 0.0627
+      },
+      "market_favorite": "home"
+    },
+    {
+      "match": "Salzburg vs Sparta Prague",
+      "home_team": "Salzburg",
+      "away_team": "Sparta Prague",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "books_counted": 35,
+      "prob": {
+        "home": 0.4802,
+        "draw": 0.2411,
+        "away": 0.2787
+      },
+      "market_favorite": "home"
+    }
+  ]
+}
